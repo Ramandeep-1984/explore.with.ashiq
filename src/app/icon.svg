@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Explore with Ashiq">
+  <rect width="64" height="64" fill="#102522" />
+  <path d="M6 50 L24 17 L34.5 34 L41.5 23.5 L58 50 Z" fill="#F5F9FC" />
+  <path d="M24 17 L30.6 28.4 L26.9 30.4 L24 25.6 L21.1 30.6 L18.4 29.3 Z" fill="#B9DCEB" />
+  <rect x="6" y="53.5" width="52" height="2" fill="#5D91AD" />
+</svg>
